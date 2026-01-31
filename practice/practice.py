@@ -7,6 +7,6 @@ name = "felix"
 age = 1
 height = 12
 is_student = True
-print("my name is",name,"i am",age,"my height is",height,"m","the status of my student eligibility is",is_student)
+print(f"my name is {name} i am {age} my height is {height} the status of my student eligibility is {is_student}")
 age_in_months = age * 12
-print("my age in months is", age_in_months)
+print(f"My age in months is: {age_in_months}")
